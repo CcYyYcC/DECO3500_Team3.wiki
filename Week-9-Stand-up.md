@@ -34,7 +34,7 @@ testing complete.
 
 | Member | Done | Next |
 |---|---|---|
-| Yucheng Chen | Ethical considerations analysis, concept development | TODO |
+| Yucheng Chen | Ethical considerations analysis (Ethical Disclaimer framework); set up wiki structure and documentation | TODO |
 | TODO | | |
 | TODO | | |
 | TODO | | |
