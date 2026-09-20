@@ -34,16 +34,14 @@ restriction to support it.
 - **[Team Meetings](Team-Meetings)** — running log of internal stand-ups
 
 ---
-
 ## Team
 
 | Member | Focus |
 |---|---|
-| Yucheng Chen | Ethical considerations, concept development |
+| Yucheng Chen | Ethical considerations · wiki structure & documentation |
 | *TBC* | *TBC* |
 | *TBC* | *TBC* |
 | *TBC* | *TBC* |
-
 ---
 
 ## Links
