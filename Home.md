@@ -11,9 +11,10 @@ sometimes takes priority over real-life commitments at the wrong moment. We help
 make that comparison themselves, before they start — and use peer awareness rather than
 restriction to support it.
 
-**[Prototype](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/prototype)** · **[Poster](#)** · **[Repository](https://github.com/CcYyYcC/DECO3500_Team3)**
-<!-- TODO: replace the poster link once it's ready --> · **[Poster](#)** · **[Repository](../)**
-<!-- TODO: replace the # links once the prototype and poster are ready -->
+**[Prototype](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/prototype)** ·
+**[Poster](#)** ·
+**[Repository](https://github.com/CcYyYcC/DECO3500_Team3)**
+<!-- TODO: replace the poster link once it's ready -->
 
 ---
 
@@ -35,6 +36,7 @@ restriction to support it.
 - **[Team Meetings](Team-Meetings)** — running log of internal stand-ups
 
 ---
+
 ## Team
 
 | Member | Focus |
@@ -43,9 +45,8 @@ restriction to support it.
 | *TBC* | *TBC* |
 | *TBC* | *TBC* |
 | *TBC* | *TBC* |
----
 
-## Links
+---
 
 ## Links
 
