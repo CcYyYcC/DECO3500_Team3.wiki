@@ -11,7 +11,8 @@ sometimes takes priority over real-life commitments at the wrong moment. We help
 make that comparison themselves, before they start — and use peer awareness rather than
 restriction to support it.
 
-🔗 **[Prototype](#)** · 📄 **[Poster](#)** · 💻 **[Repository](../)**
+**[Prototype](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/prototype)** · **[Poster](#)** · **[Repository](https://github.com/CcYyYcC/DECO3500_Team3)**
+<!-- TODO: replace the poster link once it's ready --> · **[Poster](#)** · **[Repository](../)**
 <!-- TODO: replace the # links once the prototype and poster are ready -->
 
 ---
@@ -46,5 +47,8 @@ restriction to support it.
 
 ## Links
 
+## Links
+
+- [Repository](https://github.com/CcYyYcC/DECO3500_Team3)
 - [Miro board](https://miro.com/app/board/uXjVHzNW9XU=/) — design sprint and research workspace
-- GitHub Projects — task and issue tracking
+- [GitHub Projects](https://github.com/CcYyYcC/DECO3500_Team3/projects) — task and issue tracking
