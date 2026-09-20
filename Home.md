@@ -1,0 +1,52 @@
+# DECO3500 Team 3 — Time Tokens & Time Tower
+
+A tangible time-awareness system for shared living spaces. Residents flip a physical
+cube to start a timed block (Work/Study · Entertainment · Rest) and dock it into a
+shared "Time Tower", which visualises the day as accumulating coloured particles.
+The Tower is visible to everyone in the share house, turning individual time use into
+a shared, ambient awareness.
+
+**Design opportunity:** the problem is not that people game too much, but that gaming
+sometimes takes priority over real-life commitments at the wrong moment. We help people
+make that comparison themselves, before they start — and use peer awareness rather than
+restriction to support it.
+
+🔗 **[Prototype](#)** · 📄 **[Poster](#)** · 💻 **[Repository](../)**
+<!-- TODO: replace the # links once the prototype and poster are ready -->
+
+---
+
+## Documentation
+
+### Assessment deliverables
+- **[Design Process Overview](Design-Process-Overview)** — the top-level story: how the
+  prototype came to be, what changed, what we learned
+- **[Ethical Considerations](Ethical-Considerations)** — risk analysis and design responses
+
+### Research & design
+- **[User Research](User-Research)** — interview protocol, findings, literature
+- **[Requirements](Requirements)** — experience requirements derived from our evidence
+- **[Design Iterations](Design-Iterations)** — sketches, sprint outputs, concept evolution
+- **[User Evaluation](User-Evaluation)** — test setup, findings, what we changed
+
+### Process records
+- **[Week 9 Stand-up](Week-9-Stand-up)** — project state for the in-class stand-up
+- **[Team Meetings](Team-Meetings)** — running log of internal stand-ups
+
+---
+
+## Team
+
+| Member | Focus |
+|---|---|
+| Yucheng Chen | Ethical considerations, concept development |
+| *TBC* | *TBC* |
+| *TBC* | *TBC* |
+| *TBC* | *TBC* |
+
+---
+
+## Links
+
+- [Miro board](https://miro.com/app/board/uXjVHzNW9XU=/) — design sprint and research workspace
+- GitHub Projects — task and issue tracking
