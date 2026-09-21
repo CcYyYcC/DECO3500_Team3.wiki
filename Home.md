@@ -42,7 +42,7 @@ restriction to support it.
 | Member | Focus |
 |---|---|
 | Yucheng Chen | Ethical considerations · wiki structure & documentation |
-| *TBC* | *TBC* |
+| Yiyang Qin | Hardware Prototyping · Electronics Integration · Modelling & 3D Printing |
 | *TBC* | *TBC* |
 | *TBC* | *TBC* |
 
