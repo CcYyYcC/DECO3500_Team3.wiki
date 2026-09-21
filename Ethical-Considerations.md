@@ -1,248 +1,234 @@
 # Ethical Considerations
 
-> **Author:** Yucheng Chen · **Team 3** · DECO3500 Social & Mobile Computing, Semester 2 2026
-> **Status:** Living document — updated after each round of user evaluation.
+Author: Yucheng Chen, Team 3
+Version 1, Week 9. We will update this page after each round of user evaluation.
 
----
+The completed worksheet is in the repo:
+[Ethical_Disclaimer_Team3.pdf](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/documentation/decisions/Ethical_Disclaimer_Team3.pdf)
 
-## 1. What we are assessing
+## Framework
 
-**Time Tokens & Time Tower** is a tangible time-awareness system for shared living spaces.
-Each resident has a set of physical cubes representing activity categories (Work/Study,
-Entertainment, Rest). Flipping a cube starts a timed block. Docking the cube into a shared
-"Time Tower" deposits that block, which the Tower visualises as coloured particles
-accumulating over the day. The system is designed for a **share-house / co-living context**,
-where the Tower is visible to all residents.
+We used the Ethical Disclaimer tool from
+[Ethics for Designers](https://www.ethicsfordesigners.com/ethical-disclaimer) (Gispen).
+It works through five steps: describe the current situation, list the stakeholders, write
+down the design intentions, imagine unethical situations the design could lead to, and then
+sort those situations into ones the team takes responsibility for and ones that fall outside
+the project's scope.
 
-The design intent is to make the relative priority of real-life commitments *visible* at the
-moment gaming (or any activity) competes for attention — and to use **peer awareness** as a
-gentle accountability mechanism.
+We picked this tool because our device sits in people's homes and is meant to change how
+they behave. Before building further, we wanted to write down what could go wrong and be
+clear about which of those problems were ours to deal with. The tool also treats the
+disclaimer as something to revisit at milestones, which suits a project that is still
+changing.
 
-Because the system deliberately combines **self-tracking**, **moral categorisation of time**
-and **visibility to co-habitants**, it carries ethical weight disproportionate to its small
-physical footprint. This page documents the risks we identified, how they changed the design,
-and what we explicitly do not claim.
+<!-- TODO(Yucheng): add a short cross-check against Loke & Matthews (2020) -->
 
-### Framework used
+The sections below follow the same order as the worksheet.
 
-<!-- TODO(Yucheng): replace this block with the actual structure of Loke & Matthews (2020)
-     once the course reading is confirmed, and map each risk below onto its categories. -->
+![Ethical Disclaimer worksheet, sections 1–3](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/documentation/decisions/ethical-disclaimer-p1.png?raw=true)
+*Worksheet page 1: current situation, stakeholders and design intentions.*
 
-We structure this analysis using the **Ethical Disclaimer** canvas from
-[ethicsfordesigners.com](https://www.ethicsfordesigners.com) (Gispen), which asks designers to
-state their **assumptions**, the **values embedded** in the artefact, the **potential negative
-consequences**, and the **limits of what the design guarantees**. We additionally cross-check
-our analysis against **Loke & Matthews (2020)** *(see References)*.
+## 1. The current situation
 
-We chose the Ethical Disclaimer because our concept is a persuasive, behaviour-shaping device:
-the most important ethical work is not compliance but **declaring openly what the artefact
-assumes about a "good day" and who it might harm**.
+In our interviews, most people did not describe gaming itself as the problem. What they
+described was a game taking priority over something else they had planned, at a moment when
+it shouldn't have.
 
----
+<!-- TODO: add one participant quote here, e.g. > "..." (P3) -->
 
-## 2. Assumptions embedded in the design
+The tools that already exist mostly deal with this by restricting play: screen-time limits,
+app blockers and so on. That treats the player as the thing to be controlled. We also noticed
+that in a share house, how each person spends their day is invisible to everyone else, even
+though they live on the same schedule and use the same rooms.
 
-| # | Assumption | Why it is contestable |
+What we want to change is when people make the decision. We want real-life commitments to be
+visible at the point where a game is competing with them, so people can weigh the two up
+themselves.
+
+## 2. Stakeholders
+
+Direct stakeholders are the residents who use the cubes and the housemates who can see the
+shared Tower.
+
+Indirect stakeholders are easier to overlook:
+
+- a resident who chooses not to take part, who is still visible because their Tower stays empty
+- partners and guests who spend time in the shared space
+- a head-tenant or landlord who might be the one to bring the device into the house
+- future tenants who inherit the device
+- the people who took part in our interviews and testing
+
+The first one on that list shaped a lot of our later decisions. You can't really opt out of a
+shared display. If you don't use it, people notice.
+
+## 3. Design intentions
+
+Our intended users are young adults in share houses who play video games. The device lives in
+a shared room like the kitchen or lounge. Each resident has their own set of cubes, and there
+is one Tower everyone can see.
+
+The purpose is to help people notice how their day is going and to compare a game against
+whatever else they need to do before they start playing. They do this by flipping a cube to
+start a timed block (Work/Study, Entertainment or Rest) and docking it into the Tower
+afterwards.
+
+The social part relies on housemates seeing each other's Towers. We intended this as a light
+kind of mutual accountability. We did not want to restrict anyone, rank anyone or reward
+anyone.
+
+Writing these intentions out made us realise we were assuming a few things that don't hold up
+very well:
+
+| | Assumption | Problem with it |
 |---|---|---|
-| A1 | Gaming is not inherently the problem; misplaced *priority* is. | This reframing came from our interviews, but it still assumes a hierarchy in which study/work outranks play. |
-| A2 | Making time visible leads to better decisions. | Quantified-self research shows awareness can also produce guilt, avoidance or gaming-the-metric. |
-| A3 | Housemates want to be accountable to each other. | Share-house relationships are often pragmatic, not intimate. Accountability may be experienced as intrusion. |
-| A4 | Participation is voluntary. | In a shared space, opting out is itself a visible act. Consent is socially conditioned. |
-| A5 | Three categories describe a day adequately. | Unpaid care work, commuting, caring for others and ambiguous activities have no home in the taxonomy. |
+| A1 | The problem is priority, not gaming. | This still puts study and work above play. |
+| A2 | Seeing your time helps you decide better. | It can also make people feel guilty, or start logging for the sake of the numbers. |
+| A3 | Housemates want to keep each other accountable. | A lot of share houses are practical arrangements between people who aren't close. |
+| A4 | Taking part is voluntary. | Opting out of a shared display is noticeable in itself. |
+| A5 | Three categories are enough. | Cooking, cleaning and looking after someone don't fit anywhere. |
 
----
+## 4. Unethical situations with our design
 
-## 3. Stakeholders
+We brainstormed these on post-its using the prompts on the worksheet. The numbers are used
+again in sections 5 and 6.
 
-**Direct:** the resident using the cubes; co-residents who can see the Tower.
+![Unethical situations post-its](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/documentation/decisions/ethical-disclaimer-p2.png?raw=true)
+*Worksheet page 2: fifteen situations sorted by the tool's prompts.*
 
-**Indirect:** partners/guests present in the shared space; the landlord or head-tenant who may
-introduce the device; a resident who declines to participate; future tenants who inherit the
-device and possibly its data.
+What would be really wrong?
+1. One person's Tower is mostly Entertainment and it turns into a running joke in the house.
+2. Rest gets read as laziness. Five hours of rest ends up looking like a failure everyone can see.
+3. Someone with a chronic illness or depression gets quietly compared with everyone else's "normal" day.
 
-The **indirect** group matters most here. A resident who never touches a cube is still
-enrolled in the system, because their absence from the Tower is legible to everyone else.
+What happens over a longer period?
+4. Time starts to feel like money, and rest feels like something you have to earn first.
+5. The Tower turns into a real-life daily quest. People log things for the Tower rather than for themselves.
+6. Someone who already struggles with how much they play sees their "wasted" time as a physical object other people can look at, and feels worse about it.
 
----
+What if the wrong people use it, or it's shared?
+7. A head-tenant or landlord sets it up and expects the sub-tenants to use it.
+8. One resident decides not to use it, and their empty Tower is the thing everyone notices.
+9. Someone brings up another person's Tower during an argument about chores or rent.
 
-## 4. Risk analysis and design response
+What if it's used somewhere else, or with other technology?
+10. An employer or school uses it to monitor productivity.
+11. A controlling partner or parent uses it to keep track of someone's day.
+12. Someone connects it to a smart plug so the console switches off when Work time is too low.
 
-### 4.1 Lateral surveillance in the home
+Who can get at it?
+13. Someone flips another person's cube to mess up their record.
+14. A guest looks at the Towers and works out when the house is usually empty.
+15. A resident moves out and their data is still on the device.
 
-Unlike workplace monitoring, this is **peer-to-peer surveillance among people who share a
-kitchen**. It is harder to escape than institutional monitoring — you can leave a job more
-easily than a lease. Visibility is also asymmetric in practice: existing power differences in
-a share house (head-tenant vs sub-tenant, who pays more rent, gender, age, visa status) shape
-who feels able to opt out or to comment on someone else's Tower.
+## 5. What we take responsibility for
 
-**Design response**
-- The shared layer displays **aggregate colour proportion only** — never activity names,
-  timestamps, or session-level detail.
-- A **private mode**: any block can be logged without being deposited to the Tower.
-- Visibility is **symmetric by design** — there is no "admin" view and no way to see another
-  resident's data that they cannot also see of yours.
+We decided these are ours because they come directly from choices we make in the design.
 
-### 4.2 Categorisation is a moral judgement
+### Shame from comparison (1, 9)
 
-Dividing a day into Work/Study, Entertainment and Rest already encodes the position that
-entertainment is the thing requiring restraint. Consequences:
+This is the one we worry about most. Peer awareness is the whole social mechanism of the
+device, so the risk is built in rather than accidental. It would be easy to make the Towers
+more competitive and get a stronger effect in testing, and that is exactly the direction we
+don't want to go in.
 
-- **Rest is stigmatised.** Rest is already culturally undervalued; the Tower risks making
-  "5 hours of rest" a publicly legible failure.
-- **Edge cases are erased.** Esports players, game developers and streamers work by playing.
-- **Unpaid labour is invisible.** Cooking, cleaning and caring for others have no category —
-  and the silences in a taxonomy are where its values live.
-- **Health and neurodivergence.** Chronic illness, depression and ADHD produce legitimately
-  different rhythms, which a side-by-side visualisation implicitly measures against a norm.
+So there is no leaderboard, no scores and no streaks. The Towers stand next to each other but
+nothing puts them in order. The Tower doesn't send notifications to anyone; you only see it if
+you look at it. Everything resets at the end of the day, which also means there's no history
+for someone to dig up later.
 
-**Design response**
-- Rest is rendered in a **positive, warm colour**, weighted equally in the visualisation —
-  it is never shown as loss or deficit.
-- Categories are **user-relabelled**, not fixed; the physical cube faces are blank-labelled so
-  a user defines what each face means.
-- We document the taxonomy's limits openly rather than claiming completeness.
+### How the categories judge time (2, 3)
 
-### 4.3 The line between accountability and shame
+As soon as a day is split into Work/Study, Entertainment and Rest, it suggests that
+Entertainment is the category to keep small. It also leaves out people whose job involves
+playing games, and anything like caring for someone or doing housework.
 
-This is the risk we take most seriously, because **peer pressure is our intended mechanism,
-not a side effect**. Visibility is itself a disciplinary force. Shame works in the short term
-— which is exactly why designers keep escalating it.
+Rest uses a warm, positive colour in the Tower and is never shown as time lost. The cube faces
+can be relabelled, so each person decides what their categories mean.
 
-**Design response**
-- **No leaderboard, no ranking, no streaks, no scores.** Towers are placed *side by side*,
-  never ordered.
-- No notifications to other residents; the Tower is **glanceable, not alerting**. It informs
-  when looked at, it does not summon.
-- No historical comparison between residents. Each Tower resets daily.
+### Time as money, and the daily quest problem (4, 5)
 
-### 4.4 "Absence implies guilt" and metric gaming
+The idea came from the film *In Time*, where people pass time to each other by touch and store
+it like money. In the film that's the dystopia, so we took the touching and depositing gesture
+but left out the money language. There's no balance, no debt and no spending. The Tower only
+ever fills up.
 
-A cube can be flipped while the user is elsewhere, and conversely any unlogged time is liable
-to be read as time the user is hiding. In a shared display, that inference is made **by other
-people**, not just by the self.
+Frommel and Mandryk (2022), which we used in our research, found that daily quests in games can
+end up working against the enjoyment they're meant to create. We realised our device could do
+the same thing in real life, which would be ironic for a project about gaming. So there's no
+default goal. If someone wants a goal they can set one, and it stays private.
 
-**Design response**
-- Unlogged time renders as **empty space, not a category** — the Tower shows what was
-  recorded, never what is presumed.
-- We do not claim the data is accurate. It is a **self-reported artefact**, and the README and
-  onboarding say so.
+### Vulnerable users (6)
 
-### 4.5 The "time as currency" metaphor
+The device only shows information. It never blocks anything, never punishes anyone and never
+reports to anyone. We avoided red and other warning colours. When recruiting for testing, we
+don't include people who are currently getting help for their gaming.
 
-Our concept draws on *In Time* (2011), where the commodification of time is a **dystopian
-premise and the object of critique**, not an aspiration. Uncritically importing a "time bank"
-metaphor risks:
+### Reading absence as guilt (8)
 
-- amplifying scarcity anxiety;
-- turning rest into something that must first be *earned*, i.e. encouraging self-exploitation;
-- inviting an accounting-style guilt about one's own day.
+If someone doesn't log their time, the Tower just shows empty space. It doesn't guess what
+they were doing. There's also a private mode for logging a block without it going onto the
+shared Tower.
 
-**Design response**
-- We keep the *tangibility* and *deposit* gesture but drop the vocabulary of balance, debt,
-  spending and saving from the interface.
-- Deposited time is shown as **accumulation, not expenditure** — the Tower fills, it never
-  drains.
-- We treat the speculative framing as a discussion prompt at the tradeshow rather than a
-  product claim.
+### Data (13–15)
 
-### 4.6 Who decides what a good day looks like
+The shared Tower only shows the proportions of each colour, not what someone did or when. Data
+stays on the device and isn't uploaded anywhere. It clears every day, and there is a reset
+for when someone moves out.
 
-The daily goal shown on the Tower is a value statement. If we ship a default, we are defining
-a good life for our users.
+### Our research participants
 
-This connects directly to our own research base: Frommel & Mandryk (2022) show how externally
-imposed structures such as daily quests can undermine the experience they are meant to
-support. **Our device risks becoming a real-life daily quest** — which would reproduce exactly
-the dynamic our concept set out to question.
+The interviews asked about gaming habits, procrastination and avoiding things, which is more
+personal than it sounds. Everyone gave consent before starting and knew they could stop at any
+point. We refer to participants as P1, P2 and so on, and recordings are kept locally and will
+be deleted after the course. Some participants are other students, so we made sure saying no
+was easy.
 
-**Design response**
-- **No default goal.** A goal exists only if the user sets one, and can be removed.
-- The goal is **private** by default; it is not part of the shared layer.
-- Framing throughout is descriptive ("here is your day") rather than normative
-  ("here is your day *vs* target").
+## 6. What we don't take responsibility for
 
-### 4.7 Vulnerable users
+These are outside our scope, but for most of them there is still something small we do to
+avoid making them worse.
 
-For people with problematic gaming patterns, depression, or perfectionist self-standards, a
-physical, publicly visible record of "wasted" time may intensify self-blame rather than
-support change. Self-tracking has documented counterproductive effects for these groups.
+| Situation | Whose responsibility | Our reasoning |
+|---|---|---|
+| Power imbalances already in the house (7) | Residents, landlords, tenancy law | We can't fix these. We can avoid adding to them, so there's no admin view and everyone sees the same thing. |
+| Housemates pressuring each other in general (9) | The residents | We can avoid adding pressure through rankings or alerts. We can't control how people treat each other. |
+| Using it to monitor employees, students or a partner (10, 11) | Whoever adopts it for that | It isn't what we designed it for. Having no accounts, no export and no remote access makes this harder. |
+| Connecting it to hardware that restricts play (12) | Whoever builds that | We don't provide an API, and restriction goes against the whole idea. |
+| Treating problematic gaming (6) | Clinicians and support services | The device isn't a treatment and we don't present it as one. |
+| People faking their own records (13) | The users | It's self-reported and we say so. |
+| Games designed to keep people playing | Game developers | We're responding to that, not causing it. |
 
-**Design response**
-- The device is positioned as **awareness, not intervention**. It never blocks, locks,
-  penalises, or reports.
-- No negative language, no red/alarm colour semantics anywhere in the visualisation.
-- Recruitment for evaluation explicitly screens out participants currently seeking help for
-  problematic gaming, and our materials signpost support services rather than implying the
-  device is a remedy.
+To be clear about what we're not claiming: the device isn't shown to reduce gaming time, it
+isn't a clinical tool, the data isn't accurate, and the three categories don't cover how
+everyone spends their time.
 
-### 4.8 Physical and data risks
+![Responsibility sorting](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/documentation/decisions/ethical-disclaimer-p3.png?raw=true)
+*Worksheet page 3: sorting situations into within and outside our scope.*
 
-The cubes are portable objects in a shared space and can be moved, borrowed or inspected by
-others, including guests. The Tower is a persistent physical record in a room the user does
-not solely control.
+## 7. Still open
 
-**Design response**
-- **Local storage only.** No cloud sync, no account, no export to third parties.
-- Data is **ephemeral** — the Tower resets at end of day; no long-term history is retained.
-- A physical reset/wipe is available, and handover on moving out is documented.
+Our first round of testing only looked at one person using the device, so it couldn't tell us
+anything about the shared side. For the next round we want to put several people in front of
+one Tower and ask them directly whether it feels supportive or more like being watched.
 
----
-
-## 5. Research ethics (our process, not just our product)
-
-Our interview protocol asks about gaming habits, procrastination and escapism — more personal
-territory than it first appears.
-
-- **Informed consent** obtained before each interview; purpose, recording, storage and
-  withdrawal rights stated up front.
-- **Anonymisation** — participants referred to as P1…Pn; no identifying detail in the repo.
-- Recordings stored locally and access-limited to the team; deleted after the course.
-- **Peer-pressure risk:** several participants are fellow students. We made declining
-  explicitly low-cost and avoided recruiting people in a dependent relationship with the team.
-- Evaluation sessions: participants may stop at any point, and are not asked to justify their
-  own time use.
-
----
-
-## 6. Ethical disclaimer — what we do *not* claim
-
-- This device **does not reduce gaming time**, and is not designed or validated to.
-- It is **not a clinical or therapeutic tool** and is not suitable as an intervention for
-  problematic gaming or any behavioural addiction.
-- It **cannot prevent social pressure between housemates**. It can only avoid manufacturing
-  additional pressure through ranking or alerting.
-- Its data is **self-reported and unverified**, and should not be treated as an accurate record
-  of anyone's day.
-- Its category system reflects our design assumptions and **does not represent a neutral or
-  complete account** of how time is spent.
-
----
-
-## 7. Open questions carried into the next iteration
-
-1. Does the shared Tower produce felt accountability, or felt surveillance? Our next
-   evaluation round should ask about this directly rather than inferring it from usage.
-2. Should non-participation be visually indistinguishable from an empty day?
-3. Is the deposit gesture rewarding enough to survive without any goal or score at all?
-4. How does the device behave when one housemate is clearly "doing worse" than the others —
-   and can we test that scenario safely?
-
----
+We also haven't decided whether someone who isn't taking part should look the same as someone
+who had an empty day, or whether depositing a cube feels satisfying enough without any goal or
+score. The hardest thing to test will be what it's like for the person whose Tower looks
+"worse" than everyone else's, and we still need to work out how to test that without making
+someone feel bad.
 
 ## References
 
-<!-- TODO(Yucheng): confirm the full Loke & Matthews (2020) citation from the course reading list. -->
+Baumeister, R. F., & Leary, M. R. (1995). The need to belong: Desire for interpersonal
+attachments as a fundamental human motivation. *Psychological Bulletin, 117*(3), 497–529.
 
-- Gispen, J. *Ethics for Designers* — Ethical Disclaimer canvas.
-  https://www.ethicsfordesigners.com
-- Loke, L. & Matthews, B. (2020). *[full citation to be confirmed from course readings]*.
-- Frommel, J. & Mandryk, R. L. (2022). Daily Quests or Daily Pests? The Benefits and Pitfalls
-  of Engagement Rewards in Games. *Proc. ACM Hum.-Comput. Interact.* 6, CHI PLAY, Article 226.
-  https://doi.org/10.1145/3549489
-- Baumeister, R. F. & Leary, M. R. (1995). The Need to Belong: Desire for Interpersonal
-  Attachments as a Fundamental Human Motivation. *Psychological Bulletin*, 117(3), 497–529.
+Frommel, J., & Mandryk, R. L. (2022). Daily quests or daily pests? The benefits and pitfalls
+of engagement rewards in games. *Proceedings of the ACM on Human-Computer Interaction,
+6*(CHI PLAY), Article 226. https://doi.org/10.1145/3549489
 
----
+Gispen, J. (n.d.). *Ethical disclaimer*. Ethics for Designers.
+https://www.ethicsfordesigners.com/ethical-disclaimer
 
-*Related pages: [Design Process Overview](Design-Process-Overview) ·
-[Team Meetings](Team-Meetings)*
+Loke, L., & Matthews, B. (2020). TODO
+
+Niccol, A. (Director). (2011). *In Time* [Film]. 20th Century Fox.
