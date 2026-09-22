@@ -44,7 +44,8 @@ restriction to support it.
 | Yucheng Chen | Ethical considerations · wiki structure & documentation |
 | Yiyang Qin | Hardware Prototyping · Electronics Integration · Modelling & 3D Printing |
 | Bo Wang | Prototype Development · Interaction Implementation · User Evaluation |
-| *TBC* | *TBC* |
+| Zhaoguo Huang | User Research · Evaluation Planning · Insight Synthesis |
+| *TBC* |
 
 ---
 
