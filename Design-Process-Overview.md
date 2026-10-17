@@ -116,15 +116,37 @@ moving it into shared space is where we depart from it.
 
 ## 5 · Prototype
 
-**Early builds** tested whether the idea held physically at all: an enclosure around the
-purchased components, then four rounds of revision, each triggered by a constraint found in
-the one before — shell reduced to 60 mm, cable clearance added, LED kit replaced, front
-retention redesigned.
+**Early builds** tested whether the idea held physically at all: an enclosure around the purchased components, then four rounds of revision, each triggered by a constraint found in the one before — shell reduced to 60 mm, cable clearance added, LED kit replaced, front retention redesigned.
+
 → [`/prototype/README.md`](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/prototype/README.md)
 
-**What currently works** — and was tested with users: orientation sensing, the Token's 8×8
-LED display, the timing cycle, and the Tower's structure, rails and display panel. These are
-the parts a person actually touches.
+<p>
+<img src="https://github.com/user-attachments/assets/5a3d7c60-432d-44de-93e3-812a90b2badf" alt="Initial Token enclosure and component layout" width="700">
+</p>
+
+<p>
+<img src="https://github.com/user-attachments/assets/44ac25b7-3ea6-41aa-a27a-6e2ebf0253fc" alt="Revised 60 mm Token enclosure" width="700">
+</p>
+
+<p><em>Token enclosure development: the initial component layout and the revised 60 mm design.</em></p>
+
+<p>
+<img src="https://github.com/user-attachments/assets/1813c9f6-82c4-4000-92e9-6f136fa7b2cf" alt="Token LED and controller layout" width="700">
+</p>
+
+<p>
+<img src="https://github.com/user-attachments/assets/cfccb93b-9162-44b0-8b63-7975ca3d0296" alt="Token internal supports and LED retention" width="700">
+</p>
+
+<p><em>Token CAD revisions showing the updated LED and controller layout, internal supports and LED retention.</em></p>
+
+**What currently works** — and was tested with users: orientation sensing, the Token's 8×8 LED display, the timing cycle, and the Tower's structure, rails and display panel. These are the parts a person actually touches.
+
+<p>
+<img src="https://github.com/user-attachments/assets/e1ef2cab-b7f7-4596-b788-e874aeb43806" alt="Time Tower enclosure and internal layout" width="700">
+</p>
+
+<p><em>Time Tower CAD model showing the enclosure sections, display-panel insertion and internal layout. LED patterns are illustrative.</em></p>
 
 **Simulated or incomplete:**
 
