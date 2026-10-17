@@ -121,21 +121,21 @@ moving it into shared space is where we depart from it.
 → [`/prototype/README.md`](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/prototype/README.md)
 
 <p>
-<img src="https://github.com/user-attachments/assets/5a3d7c60-432d-44de-93e3-812a90b2badf" alt="Initial Token enclosure and component layout" width="700">
+<img width="700" alt="TIME TOKEN外壳CAD展示-2" src="https://github.com/user-attachments/assets/4ca2ac40-3718-4457-ac3a-dd6251fdfa8b" />
 </p>
 
 <p>
-<img src="https://github.com/user-attachments/assets/44ac25b7-3ea6-41aa-a27a-6e2ebf0253fc" alt="Revised 60 mm Token enclosure" width="700">
+<img width="700" alt="时间令牌60毫米结构修订图-3" src="https://github.com/user-attachments/assets/0800f7f6-604a-485e-bb3a-def13c8c50f2" />
 </p>
 
 <p><em>Token enclosure development: the initial component layout and the revised 60 mm design.</em></p>
 
 <p>
-<img src="https://github.com/user-attachments/assets/1813c9f6-82c4-4000-92e9-6f136fa7b2cf" alt="Token LED and controller layout" width="700">
+<img width="700" alt="TIME TOKEN V4 LED外壳设计-4" src="https://github.com/user-attachments/assets/91b9c3ec-4d8c-47f2-a6a0-a082de0c4b09" />
 </p>
 
 <p>
-<img src="https://github.com/user-attachments/assets/cfccb93b-9162-44b0-8b63-7975ca3d0296" alt="Token internal supports and LED retention" width="700">
+<img width="700" alt="TOKEN V6支撑平台与LED安装-5" src="https://github.com/user-attachments/assets/0e8d96f2-f61f-4967-9862-18ae3677305e" />
 </p>
 
 <p><em>Token CAD revisions showing the updated LED and controller layout, internal supports and LED retention.</em></p>
@@ -143,7 +143,7 @@ moving it into shared space is where we depart from it.
 **What currently works** — and was tested with users: orientation sensing, the Token's 8×8 LED display, the timing cycle, and the Tower's structure, rails and display panel. These are the parts a person actually touches.
 
 <p>
-<img src="https://github.com/user-attachments/assets/e1ef2cab-b7f7-4596-b788-e874aeb43806" alt="Time Tower enclosure and internal layout" width="700">
+<img width="700" alt="时间塔三段式旋锁外壳-1" src="https://github.com/user-attachments/assets/a8198eca-2800-49f0-84d2-6af8495221f6" />
 </p>
 
 <p><em>Time Tower CAD model showing the enclosure sections, display-panel insertion and internal layout. LED patterns are illustrative.</em></p>
