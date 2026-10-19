@@ -1,135 +1,373 @@
 # Design Iterations
 
-## Process
+How the concept moved from a reward-loop framing to three tokens and a two-column
+Tower, and what each discarded version contributed.
 
-We ran a **Design Sprint** structure (Map → Lightning Demos → Crazy 8s → Solution Sketch →
-Storyboard → Prototype → Scorecard), twice.
+> Full process record: **Project Development Notebook** `TODO — link`
+> Build record and photographs: [`/prototype/README.md`](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/prototype/README.md)
 
-| Round | Focus | Outcome |
-|---|---|---|
-| Sprint 1 | Gamified deadline visualisation. The user is a surfer; approaching deadlines are sharks closing in behind them, pushed back by making progress on the task | Abandoned. See below |
-| Sprint 2 | Tangible time tokens + shared tower | Current direction |
+---
 
-### Why Sprint 1 was abandoned
+# Part 1 · Framing
 
-The shark concept came out of the 23 August meeting and was popular in the room. It kept
-gaming legitimate, which mattered to us: a player could keep playing and still see the
-deadline approaching, so the system never had to say that gaming was the wrong choice.
+## 1.1 The brief we abandoned
 
-Three things stopped it. The first was input. Nothing in the concept answered how progress
-on a real task would get into the system, and every answer we tried was some version of the
-user telling it, which is the self-reporting burden that the tracking apps in our interviews
-already fail at. The second was that a pursuing threat is a pressure device. Our research
-said people already turn to games when pressure rises (F4), so a design that adds pressure
-at exactly that moment works against itself. The third was that the social layer was bolted
-on. We could imagine seeing a friend's sharks, but that is watching someone else's anxiety,
-not shared awareness.
+The project began as *combatting computer game addiction*. Our first explanatory lens was
+the Skinner Box: repeated actions strengthened by reinforcement, especially when rewards are
+frequent, uncertain or socially meaningful. It was a useful way in and too narrow to hold.
+Games do not retain people through reward alone — they also create obligations, accumulated
+investment and relationships that make stopping hard even when play has stopped being
+enjoyable.
 
-What survived into Sprint 2 was the commitment underneath it: make the competing claim on
-your time visible, and leave the decision to the person.
+| Mechanism | What it suggested we ask |
+| --- | --- |
+| Reinforcement / reward loop | What makes a player start another session or another match? |
+| Temporal obligation | Does the player feel they lose something by not returning? |
+| Sunk cost / collection | Does accumulated investment influence the decision to continue? |
+| Social obligation | Is continued play a personal choice, a social commitment, or both? |
 
-A second concept, **Time Bank**, sat between the two sprints. Time as a resource you budget
-and spend across activities, managed through a task-style interface. It carried the right
-idea in the wrong form, because it asked people to maintain their time in yet another
-interface.
+## 1.2 Separating four things that get collapsed into one
 
-The **design-concepts exploration** on the Miro board (8 September 2026) is what moved Time
-Bank off the screen. Working through Slow Technology, Tangible Interaction and Speculative
-Design, *Tangible Task Blocks* — physical blocks moved between Later, Today and Done — turned
-out to be the direct ancestor of the Token, and Slow Technology is where the commitment to
-gradual, ambient feedback over immediate correction came from. Full record:
-[`/design/Miro_Design_Concepts.md`](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/design/Miro_Design_Concepts.md).
+Enjoyment, high engagement, compulsive engagement and disorder are not the same, and the
+boundary between them cannot be a number of hours. Someone may spend many hours on a chosen
+hobby without conflict; someone else may play less, repeatedly avoid urgent responsibilities
+and be unable to stop. That gave us four questions worth designing around:
 
-<!-- TODO: add screenshots from the Miro board for each stage. Images carry a lot of the
-     marks here — caption each one with what decision it led to. -->
+- Is gaming still an active choice? *(autonomy, rather than judging the activity)*
+- Does it conflict with the person's intended life? *(study, work, sleep, relationships)*
+- Does the behaviour persist despite harm or regret? *(a pattern, not a preference)*
+- Can the person reconsider at meaningful moments? *(reflection, not restriction)*
 
-## Concept origin
+## 1.3 The questionnaire we threw away
 
-The concept draws on ***In Time* (2011)**, in which people transfer time by touching wrists
-or devices, and time is stored and exchanged like currency. We took the *gesture* and the
-*tangible container* from this reference, while deliberately rejecting its economic framing
-(see [Ethical Considerations §4.5](Ethical-Considerations)).
+Version 1 was MOBA-only. We expected ranked matches, team dependence and continuous rounds
+to produce a mechanism specific to the genre. They did not — the same experiences turned up
+in RPGs, sandbox games, casual games and online communities — and we could not justify why
+MOBA should be the only genre in scope.
 
-A second reference is ***Daily Stack*** (2010, Anders Hojmose & Sebastian Rønde Thielke,
-CIID): wooden bricks, each standing for a task type and a span of time, physically stacked
-on a base as you work. Daily Stack established for us that a stack is legible on its own —
-height, colour mix and shape can be read across a room with no screen and no numbers. It
-kept the record personal, on one desk; moving that stack into a space other people share is
-where our project departs from it.
+Version 2 was genre-agnostic and participant-led: warm-up, motivation, decision points,
+conflict, counter-examples, design prompts. It deliberately included people who played
+rarely or not at all. Those negative cases are what stopped us assuming gaming behaviour has
+one universal meaning.
 
-## Current concept — Time Tokens & Time Tower
+---
 
-**Time Tokens** — physical cubes, one face per activity category (Work/Study, Entertainment,
-Rest). Flipping a cube onto a face starts a timed block; an LED grid shows progress. Haptic
-feedback at the end of a block is specified but **not yet working** — the purchased
-vibration module does not respond, so the completion signal is currently visual only.
+# Part 2 · From transcripts to a design opportunity
 
-**Time Tower** — a shared floor/shelf device in the common area. A completed block is
-deposited into the Tower, which accumulates as a vertical stack of coloured blocks — one
-block, one hour. The transfer from Token to Tower is **designed but not yet integrated**:
-the ESP32 hardware is in place and space is reserved, but the communication path has not
-been verified end to end.
+## 2.1 Seven story clusters
 
-**Social layer** — intended for share-houses: every resident has tokens, and the Tower is
-visible to all, creating mutual awareness and light accountability. This is a design
-intention, not a demonstrated effect — the prototype has only been tested with one person at
-a time (see [User Evaluation](User-Evaluation)).
+Fourteen interviews, compared across participants rather than counted. We preserved
+contradictions deliberately — the same number of hours was described as meaningful leisure
+by one participant and avoidance by another.
 
-![Concept sheet](TODO-upload-image)
-*Caption: TODO*
+1. Social gaming changes when people start and stop — leaving affects teammates, not just you.
+2. Competition and immediate feedback support competence; "one more game" makes stopping feel premature.
+3. Immersion creates an unfinished experience — the world, not the reward, is what continues.
+4. Collection and self-set goals create commitment that outlasts enjoyment.
+5. Live-service systems turn play into routine; absence feels like loss.
+6. Gaming becomes an attention shelter from stress, uncertainty or difficult tasks.
+7. High playtime is not the same as addiction.
 
-![Rendered concept](TODO-upload-image)
-*Caption: TODO*
+These were clusters, not personas and not seven design directions. Their job was to make the
+range visible before we converged.
 
-## Physical iterations
+## 2.2 The two that did the work
 
-Four rounds of enclosure development, each triggered by a constraint found in the one
-before. Build record and photographs:
-[`/prototype/README.md`](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/prototype/README.md).
+The clusters still described mechanisms more than consequences, so we went back to the
+transcripts and built story cards — situation, apparent behaviour, hidden tension, design
+implication. Two of them attacked time-based judgement from opposite sides.
+
+**Story 1 — reduced gaming time does not mean the problem is resolved.**
+External limits can reduce visible play without touching why the activity is compelling.
+Remove the restriction and the pattern returns; or the player substitutes another avoidance
+behaviour. This moved our attention from suppressing behaviour to helping the player
+understand the choice, the desire and the competing priority.
+
+**Story 5 — the same engagement means different things in different lives.**
+A long session may be a deliberate, satisfying leisure choice. It may equally be connected
+to low confidence, stress, avoidance or a lack of rewarding alternatives. Time alone cannot
+tell you which. Support has to help people interpret their own activity rather than impose
+one threshold.
+
+## 2.3 Combined insight
+
+Story 1 showed that controlling time does not change the relationship with gaming. Story 5
+showed that time cannot diagnose the problem in the first place.
+
+> **Time is not the central variable in anti-addiction design. Priority judgement is.**
+
+The opportunity became: help people compare the immediate reward of continuing against the
+delayed value of study, work, sleep or recovery — and make that comparison available while
+the decision is still open. The system does not decide what the user should value.
+
+<!-- IMG-A — Refined Stories 1 and 5 converging into the design opportunity (analysis board) -->
+![IMG-A](TODO-UPLOAD)
+<sub>*Stories 1 and 5 converging on the design opportunity. Team analysis board.*</sub>
+
+## 2.4 Values carried into every later decision
+
+| Value | What it meant in practice |
+| --- | --- |
+| **Autonomy** | The user chooses the allocation and can change it. The object never locks access |
+| **Awareness** | Current and intended allocation are visible before time disappears unnoticed |
+| **Personal priorities** | Work, gaming and rest are read against the user's own situation |
+| **Reconsideration** | The most important interaction is a pause that supports a fresh choice |
+| **Non-judgement** | Gaming stays legitimate. The problem is unresolved conflict, not entertainment |
+
+---
+
+# Part 3 · Concept attempts
+
+Five criteria came out of the research and we used them to compare every concept: the user
+sets their own commitment; the design creates a visible decision point; progress is
+understandable without detailed task measurement; the interaction is tangible and
+low-friction; any social layer gives awareness rather than competition.
+
+## 3.1 Odyssey Escape / Deadline Shark
+
+Deadline pressure as a spatial threat. A boat moves toward a sea monster when no progress is
+made and toward a lighthouse when real-world work is completed. A multiplayer version let
+friends see each other's positions and send lightweight encouragement.
+
+<!-- IMG-B — Odyssey Escape concept visualisation -->
+![IMG-B](TODO-UPLOAD)
+<sub>*Odyssey Escape. Concept visualisation produced during ideation; not an engineering drawing.*</sub>
+
+<!-- IMG-C — Deadline Shark physical direction -->
+![IMG-C](TODO-UPLOAD)
+<sub>*Deadline Shark: the boat moves between danger and safety as real-world progress changes.*</sub>
+
+It was the most popular idea in the room and we spent real time on it. Three things killed
+it. Implementation depended on measuring real-world task progress, and hours, subtasks and
+percentages do not compare across different tasks and people — every answer we tried came
+down to the user reporting by hand, which is the self-reporting burden the tracking apps in
+our interviews already fail at. A pursuing threat is a pressure device, and our research said
+people reach for games when pressure rises, so it would have pushed hardest in the wrong
+direction. And the social layer amounted to watching someone else's deadlines close in,
+which is shared anxiety rather than shared awareness.
+
+**What survived:** make the competing claim on your time visible, and leave the decision to
+the person.
+
+## 3.2 Revolver commitment
+
+This one changed the unit of measurement. Instead of the system estimating task progress,
+the user declares how much effort they are willing to commit that day: consider your state,
+deadlines and need for rest; load one to six rounds, each a work or study unit; fire a round
+only once the corresponding unit is done; at day's end the system checks the commitment you
+set for yourself.
+
+Stronger, because it measures commitment completion rather than claiming to measure the
+value of a task — the judgement stays personal and adjustable. The weapon metaphor was not
+kept. **Its mechanism was: self-selected units that become tangible.**
+
+## 3.3 Conquest Wheel (讨伐之轮)
+
+The loaded rounds became characters placed around a rotating schedule. Each character is a
+planned period; when its time arrives, completing the plan launches it into a central battle.
+Commitment and progression preserved, gun replaced with a fantasy board game.
+
+<!-- IMG-D — Conquest Wheel concept visualisation -->
+![IMG-D](TODO-UPLOAD)
+<sub>*Conquest Wheel. Concept visualisation produced during ideation; not an engineering drawing.*</sub>
+
+Strong narrative, clear daily ritual — and a great many mechanical parts, character meanings
+and rules. The spectacle competed with the reflective choice it was supposed to support.
+
+## 3.4 Time as a Physical Landscape
+
+The combat metaphor removed entirely. Modular blocks represent study, gaming, rest and
+social activity. The user arranges a planned timeline, then builds the actual timeline as
+the day unfolds — a physical comparison between intention and lived experience.
+
+<!-- IMG-E — Time as a Physical Landscape concept visualisation -->
+![IMG-E](TODO-UPLOAD)
+<sub>*Planned and actual time as parallel rows of modular activity blocks.*</sub>
+
+Simpler and more legible. It treated entertainment and rest as legitimate parts of the day,
+made planned and actual directly comparable, and dropped the punitive vocabulary. It also
+preserved the strongest idea from the revolver: time commitments chosen and handled as
+discrete units.
+
+## 3.5 Comparison
+
+| Direction | Contributed | Main limitation | Outcome |
+| --- | --- | --- | --- |
+| **Odyssey Escape / Deadline Shark** | Visible pressure, movement, social presence | Needs task-progress estimation; may increase anxiety | Not selected |
+| **Revolver commitment** | Self-selected daily commitment in discrete units | Weapon metaphor; narrow focus on work completion | Mechanism retained |
+| **Conquest Wheel** | Planning ritual, time sequence, playful physical action | Mechanically complex and metaphor-heavy | Not selected |
+| **Physical Landscape** | Planned/actual comparison across work, gaming and rest | Large device, too many loose parts | **Direction selected** |
+
+The strongest concept was not the most dramatic one. Threat → commitment → visible
+allocation moved the prototype steadily closer to the interview finding: people need support
+to judge priorities, not a device that judges them.
+
+## 3.6 Theory that shaped the form
+
+The design-concepts exercise on the Miro board (8 September) is where the idea came off the
+screen. Working through **Slow Technology**, **Tangible Interaction** and **Speculative
+Design** produced *Tangible Task Blocks* — physical blocks moved between Later, Today and
+Done — the direct ancestor of the Token. Slow Technology is where our commitment to gradual,
+ambient feedback over immediate correction came from.
+
+Two external references shaped the object. ***In Time*** (2011) gave us the gesture and the
+tangible container, with its economic framing deliberately rejected: the Tower accumulates
+rather than depletes, and the interface avoids balance, debt and spending vocabulary
+([Ethics §4.5](https://github.com/CcYyYcC/DECO3500_Team3/wiki/Ethical-Considerations)).
+***Daily Stack*** (2010, Anders Hojmose & Sebastian Rønde Thielke, CIID) established that a
+stack is legible on its own — height, colour mix and shape read across a room with no screen
+and no numbers. Daily Stack kept the record on one desk; moving it into shared space is
+where we depart from it.
+
+---
+
+# Part 4 · Building it
+
+## 4.1 Reducing the Landscape
+
+The Physical Landscape became a smaller system: separate tokens for Study, Exercise and
+Gaming, each turning a chosen hour into a tangible unit, and a Tower that collects completed
+units so the day reads as a mixture of activities rather than one productivity score.
+
+<!-- IMG-F — Time Tokens and Time Tower concept visualisation -->
+![IMG-F](TODO-UPLOAD)
+<sub>*Final system direction. Concept visualisation; functional scope defined below.*</sub>
+
+**Core cycle: Flip → Track → Transfer → Reflect & Restart**
+
+| Step | User action | System response | Purpose |
+| --- | --- | --- | --- |
+| Choose | Select the token matching the next activity | Activity icon and available unit shown | Make intention explicit |
+| Flip | Turn the token onto its active face | One-hour timer begins once orientation is stable | A deliberate physical gesture |
+| Track | Continue the activity | 8×8 matrix shows progress | Time visible without a phone |
+| Notify | Reach the end of the unit | Display changes; token vibrates | Create a decision point |
+| Reconsider | Flip back, continue, or pick another token | Completed unit is recorded | Restore active choice |
+| Transfer | Unit goes to the Tower | The day accumulates visually | Reflection, and shared awareness |
+
+## 4.2 Form exploration
+
+Three sketched forms before committing: a capsule with a moving section, a triangular body,
+and a cylinder with simple LEDs. Sketching separated the interaction problem from the
+styling problem.
+
+<!-- IMG-G — early form sketches -->
+![IMG-G](TODO-UPLOAD)
+<sub>*Capsule, triangular body and cylinder.*</sub>
+
+## 4.3 The cylinder, and what it exposed
+
+The cylinder was built first as a minimal flip-to-time object: three LEDs for accumulated
+units, a ball tilt switch for upright/flipped. Clear enough to discuss, and it exposed three
+limits — a cylinder rolls, its resting direction is ambiguous, and three LEDs can only show
+a small set of discrete states.
+
+<!-- IMG-H — cylinder minimal prototype, exploded view -->
+![IMG-H](TODO-UPLOAD)
+<sub>*Intermediate design, not the final implementation.*</sub>
+
+We also examined a Small Battery Box manual as a reference for a capsule that could twist or
+separate to reveal an internal section. Not adopted: more custom mechanical design, more
+failure points, and attention pulled away from the flip interaction the concept existed to
+test.
+
+## 4.4 Implementation decisions
+
+| Earlier option | Issue found | Final decision |
+| --- | --- | --- |
+| Capsule twist / pull mechanism | Mechanically complex, unrelated to the flip | Fixed enclosure, no moving outer mechanism |
+| Cylindrical body | Rolls; weak orientation cues | Rounded cuboid with two stable faces |
+| Three independent LEDs | Three discrete units, thin feedback vocabulary | 8×8 LED dot matrix — icon, progress, completion |
+| Ball tilt switch | Noisy binary tilt signal | Tri-axis digital orientation sensor |
+| Automatic task measurement | Tasks cannot be compared reliably | Time the commitment the user chose |
+| Punitive lock-out | Conflicts with autonomy; does not change desire | Notify and invite reconsideration; never prevent play |
+
+Activity meaning must not rely on colour alone — the matrix carries an icon as well.
+
+## 4.5 Enclosure iterations
+
+Four rounds, each triggered by a constraint found in the one before.
 
 | # | What changed | Why |
-|---|---|---|
-| 1 | Enclosure built directly around the purchased components | First assembly — established that the parts fit together at all |
-| 2 | Shell reduced to 60 mm; cable clearance added | The first shell was larger than it needed to be, and wiring had nowhere to sit |
-| 3 | LED kit replaced; front retention redesigned | The original LED module could not be held reliably, and there was no room for screws at the front |
-| 4 | Final exterior and internal assembly | Consolidated the above into the version used for testing |
+| --- | --- | --- |
+| 1 | Enclosure built around the purchased components | First assembly — establish that the parts fit at all |
+| 2 | Shell reduced to 60 mm; cable clearance added | First shell was larger than needed; wiring had nowhere to sit |
+| 3 | LED kit replaced; front retention redesigned | Original module could not be held reliably; no room for front screws |
+| 4 | Final exterior and internal assembly | Consolidated into the tested version |
 
-The Tower developed in parallel: a three-part body, LED rails for the 8 × 32 panel, and
-support platforms for the control boards. Structural problems identified during that work
-are logged in the build record.
+The Tower developed in parallel: three-part body, LED rails for the 8×32 panel, support
+platforms for the control boards.
 
-## Decisions and what changed
+## 4.6 Interaction states
+
+| State | Entry | Behaviour | Exit |
+| --- | --- | --- | --- |
+| **Ready** | Upright and stable | Activity identity and availability | Stable flip to active face |
+| **Running** | Active orientation confirmed | Timer runs; matrix updates | Unit completes, or user flips back |
+| **Complete** | Chosen unit reaches zero | Completion pattern and vibration | User acknowledges by flipping |
+| **Paused / cancelled** | Flipped back before completion | Elapsed state held or cancelled per test setting | Flip again or reset |
+| **Review** | Completed unit recorded | Daily count shown, or transferred to Tower | Select next activity |
+
+---
+
+# Part 5 · Current build
+
+**Three tokens.** Study, Exercise and Gaming are all built and working. Flip starts the
+one-hour unit; the 8×8 matrix shows progress and completion; completed units transfer to the
+Tower automatically.
+
+**Two columns.** The Tower runs a left and a right column, so two people's records sit side
+by side and stay attributable. This is a direct response to evaluation — participants asked
+for separation before they were willing to put anything on a shared display.
+
+**Planning strips.** Hook-and-loop strips down the Tower's side carry coloured plan markers,
+placed beside the traces that actually accumulated. This brings back the one thing the
+Physical Landscape had and the reduced system had lost — planned next to actual — without
+returning to a large device covered in loose parts. The Tower is no longer only a record of
+what happened; it holds what someone meant to do as well.
+
+<!-- IMG-I — current build: three tokens, Tower with two columns and planning strips -->
+![IMG-I](TODO-UPLOAD)
+<sub>*Latest build.*</sub>
+
+## Decisions traced to evidence
 
 | Decision | Why | Evidence |
-|---|---|---|
-| Shifted from screen-based app to tangible object | Interviews found that self-imposed limits and tracking apps lasted days; the methods that worked were environmental rather than rule-based. A physical object changes the environment instead of adding another thing to manage | [User Research](User-Research) F1, F3; Miro concept exploration (Tangible Interaction) |
-| Shifted from individual tracking to shared display | Other people were the most reliable regulator of when play starts and stops — more reliable than self-control | [User Research](User-Research) F3 (7 of 14 interviews) |
-| Removed leaderboard / scoring | Ethical risk of shaming. Our own speculative exercise — a "Responsibility Score" visible to friends — was deliberately uncomfortable, and showed us the line we did not want to cross | [Ethics 4.3](Ethical-Considerations); Miro Speculative Design outcome |
-| Rejected the economic framing of *In Time* | The Tower accumulates rather than depletes; no balance, debt or spending vocabulary. A depleting display would turn time into a thing you can run out of in front of your housemates | [Ethics 4.5](Ethical-Considerations) |
-| Reliability prioritised over new features | An unregistered flip is indistinguishable from a wrong gesture, which breaks the one interaction the whole concept rests on | [User Evaluation](User-Evaluation) E1 |
-| Three distinct display states (waiting / timing / complete) | A single progress line was being asked to communicate three different states, and participants could not tell them apart | [User Evaluation](User-Evaluation) E3 |
+| --- | --- | --- |
+| Screen-based app → tangible object | Self-imposed limits and tracking apps lasted days; what worked was environmental, not rule-based. A physical object changes the environment instead of adding another thing to manage | [User Research](https://github.com/CcYyYcC/DECO3500_Team3/wiki/User-Research) F1, F3; Miro (Tangible Interaction) |
+| Individual tracking → shared display | Other people regulate when play starts and stops more reliably than self-control | [User Research](https://github.com/CcYyYcC/DECO3500_Team3/wiki/User-Research) F3 (7 of 14) |
+| No leaderboard or score | Ethical risk of shaming. Our own "Responsibility Score" speculative exercise was deliberately uncomfortable and showed us the line | [Ethics §4.3](https://github.com/CcYyYcC/DECO3500_Team3/wiki/Ethical-Considerations); Miro Speculative Design |
+| Rejected the economic framing of *In Time* | The Tower accumulates rather than depletes. A depleting display turns time into something you run out of in front of other people | [Ethics §4.5](https://github.com/CcYyYcC/DECO3500_Team3/wiki/Ethical-Considerations) |
+| Reliability before new features | An unregistered flip is indistinguishable from a wrong gesture, and the whole concept rests on that one interaction | [User Evaluation](https://github.com/CcYyYcC/DECO3500_Team3/wiki/User-Evaluation) E1 |
+| Three distinct display states | One progress line was communicating three different things | [User Evaluation](https://github.com/CcYyYcC/DECO3500_Team3/wiki/User-Evaluation) E3 |
+| Two separate columns on the Tower | Participants wanted their records attributable before they would contribute | [User Evaluation](https://github.com/CcYyYcC/DECO3500_Team3/wiki/User-Evaluation) E4 |
+| Kept the hourly checkpoint | It is the reconsideration moment the design exists for — retained deliberately, with its effectiveness recorded as unverified | [User Evaluation](https://github.com/CcYyYcC/DECO3500_Team3/wiki/User-Evaluation) E5 |
 
-## Open questions
+---
 
-Carried forward rather than resolved:
+# Open questions
 
-The hourly unit is the big one. Participants understood the flip and still did not want to
-repeat it every hour, so a session that runs longer than an hour needs a start/end
-interaction we have not designed yet ([User Evaluation](User-Evaluation) E5).
+**The hourly unit.** Participants understood the flip and still said they would not repeat
+it every hour. We kept it rather than removing it, because the checkpoint is the mechanism —
+but whether it produces reflection or interruption is unverified, and a session running
+longer than an hour still needs a start/end interaction we have not designed.
 
-The Tower also still shows activity type rather than who contributed. Several participants
-asked for separate columns before they would be comfortable putting anything on it
-([User Evaluation](User-Evaluation) E4).
+**Incomplete hours.** The system records whole units only. A session that ends at forty
+minutes leaves no trace at all, and partial sessions are exactly what participants described
+most often.
 
-## Limitations of the current design
+**Identity on the display.** Two columns make records separable, but symbols and user
+identity were still unclear in testing. Separable is not the same as legible.
 
-- Token-to-Tower transfer is not integrated; the two devices have been developed and tested
-  separately.
-- Haptic feedback does not function.
-- Only the Work/Study token has been built and tested; Entertainment and Rest exist as
-  designed lid variants.
-- The Token runs on external USB power — there is no battery in this version, so it is not
-  yet portable in the way the concept assumes.
-- Multi-user operation has not been demonstrated. Three activity tokens is not three users.
-- The Tower displays blocks in the order they were submitted, which is not necessarily the
-  order the activities happened in.
+**Privacy against interpretation.** More detail helps people read the record and increases
+what they expose. These pull in opposite directions and we have not resolved the balance.
+
+# Limitations of the current design
+
+- Multi-user operation is **supported but not demonstrated**: two columns exist; two people
+  who actually share a space have not used them.
+- Only whole hours can be recorded.
+- Portability is unresolved for the Exercise token, which is the one most likely to leave the room.
+- Local feedback on the Token is weak enough that uncertain users flip repeatedly when the
+  Tower is out of sight.
+- The Tower displays traces in submission order, which is not necessarily the order the
+  activities happened in.
