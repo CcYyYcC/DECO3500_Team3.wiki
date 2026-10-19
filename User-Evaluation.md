@@ -15,7 +15,7 @@ Two formative rounds. Neither is a test of natural multi-user use — that is st
 
 ---
 
-# Round 1 — Can one person use it?
+# Round 1
 
 **Method:** scenario-based think-aloud with short post-test interviews. Three participants
 (students who study in shared or semi-shared spaces, recruited from the team's networks),
@@ -96,7 +96,7 @@ unit from a settled parameter to an open question. E6 bounded what the project c
 
 ---
 
-# Round 2 — Can a shared trace be read, and what does it provoke?
+# Round 2 
 
 **Design:** the protocol specifies **Test A** (one real participant plus programmed housemate
 B_sim) and **Test B** (two real participants in a shared setting). **Only Test A was run.**
