@@ -13,10 +13,6 @@ Two formative rounds. Neither is a test of natural multi-user use — that is st
 | **What it could not** | Anything social | Genuine reciprocal interaction |
 | **Evidence** | [`/research/user_test/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test) | [`/research/user_test/Evaluation_02/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/Evaluation_02) |
 
-> ⚠️ **Participant labels are not continuous across rounds.** Round 1's P01–P03 and Round 2's
-> P01–P02 are different people. A bare citation like `P01-042` is ambiguous unless the round
-> is named. Recommended fix: relabel as `R1-P01` and `R2-P01` in the repository.
-
 ---
 
 # Round 1 — Can one person use it?
