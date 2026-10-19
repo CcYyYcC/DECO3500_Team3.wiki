@@ -1,5 +1,57 @@
 # User Research
 
+## How the research direction was set
+
+The initial domain was *combatting computer game addiction*. Our first explanatory lens was
+the **Skinner Box**: repeated actions strengthened by reinforcement, particularly when
+rewards are frequent, uncertain or socially meaningful.
+
+It opened the topic and was too narrow to hold. Games do not retain people through reward
+alone — they also create obligations, accumulated investment and relationships that make
+stopping difficult even when play is no longer fully enjoyable. That gave us a wider
+mechanism map to ask about:
+
+| Mechanism | What it suggested we ask |
+|---|---|
+| Reinforcement / reward loop | What makes a player start another session or another match? |
+| Temporal obligation | Does the player feel they will lose something if they do not return? |
+| Sunk cost / collection | Does accumulated investment influence the decision to continue? |
+| Social obligation | Is continued play a personal choice, a social commitment, or both? |
+
+The literature connected problematic play with emotional dependence, social detachment,
+stress and lower academic performance — useful for understanding risk, but not grounds for
+labelling every highly engaged player as addicted. So we separated four ideas that often get
+collapsed into one: **enjoyment, high engagement, compulsive engagement and disorder**. The
+practical boundary cannot be a fixed number of hours: one person may spend many hours on a
+chosen hobby without conflict, while another plays less, repeatedly avoids urgent
+responsibilities, and feels unable to stop.
+
+That produced the four questions the interviews were actually built around:
+
+| Question | Why it matters |
+|---|---|
+| Is gaming still an active choice? | Tests autonomy rather than judging the activity itself |
+| Does gaming conflict with the person's intended life? | Connects play with study, work, sleep, relationships and self-defined goals |
+| Does the behaviour persist despite harm or regret? | Distinguishes a temporary preference from a difficult-to-change pattern |
+| Can the person reconsider at meaningful moments? | Points toward reflection rather than restriction |
+
+### The questionnaire we discarded
+
+**Version 1 was MOBA-only.** We expected ranked matches, team dependence and continuous
+rounds to give a distinctive account of problematic play. They did not — the same experiences
+appeared in role-playing games, sandbox games, casual games and other online communities —
+and we could not explain convincingly why MOBA should be the only genre in scope.
+
+**Version 2 was genre-agnostic and participant-led**, and deliberately included people who
+played rarely or did not currently play. Those negative cases are what stopped us assuming
+gaming behaviour has one universal meaning.
+
+> **Reflection.** Starting with the Skinner Box helped us recognise persuasive systems, but
+> it risked reducing players to reward-driven behaviour. Expanding the scope to obligation,
+> identity, context and autonomy made the later interviews more open and less judgemental.
+
+---
+
 ## Methods
 
 | Method | Participants | Status |
@@ -8,14 +60,17 @@
 | Literature review | — | Ongoing |
 | Survey / observation / probes | — | Not conducted — the first round relied on interviews |
 
-Interviews were run individually by each team member and transcribed to English. Two
-sessions (Yucheng Chen's) also have original audio. Transcripts are in the repository under
+Interviews were run individually by each team member and transcribed to English. Two sessions
+(Yucheng Chen's) also have original audio. Transcripts are in the repository under
 [`/research/interviews/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/interviews),
 named `<interviewer>_<number>`.
 
-Participants were students and recent graduates who play regularly or had played heavily in
-the recent past. Several had already reduced their play, which turned out to be useful: they
-could describe what made them stop without being asked to justify current behaviour.
+The sample intentionally included different gaming preferences and different levels of
+engagement, including participants who did not play games. **The aim was not to estimate
+prevalence** — it was to collect contrasting accounts that could challenge our early
+assumptions. Several participants had already reduced their play, which turned out to be
+useful: they could describe what made them stop without being asked to justify current
+behaviour.
 
 ## Interview protocol
 
@@ -42,6 +97,8 @@ wrong answers; we are interested in concrete personal examples.
     prompted that decision, and what happened afterwards?
 
 **Closing:** is there anything important about your gaming experience that we didn't ask about?
+
+---
 
 ## Key findings
 
@@ -103,40 +160,50 @@ wrong answers; we are interested in concrete personal examples.
 
 Three directions were closed off by the findings rather than by preference.
 
-Blocking and time limits were the first to go. Participants who had tried self-imposed
-limits described them lasting a few days at most. What actually worked for them was
-environmental: uninstalling the game, or living somewhere with Wi-Fi too poor to play on.
+Blocking and time limits were the first to go. Participants who had tried self-imposed limits
+described them lasting a few days at most. What actually worked for them was environmental:
+uninstalling the game, or living somewhere with Wi-Fi too poor to play on.
 
 Targeting total hours went next, since F1 says the number of hours is not what people are
-troubled by. And intervening at the start of a session would miss the point of F2, which
-puts the decision inside the session, repeated many times over.
+troubled by. And intervening at the start of a session would miss the point of F2, which puts
+the decision inside the session, repeated many times over.
 
-## Reframing the design opportunity
+---
 
-The problem is not that players *play too much*, but that a game can occupy a higher
-priority than real-world responsibilities **at the wrong moment**. Our design goal is
-therefore to help players make one active comparison — between the game's immediate reward
-and the delayed value of a real-life task — before or during play.
+## From findings to the design opportunity
 
-**How Might We:** help players make real-life priorities visible when gaming competes for
-their attention, so they can autonomously decide where to focus?
+We compared interviews across participants rather than counting isolated answers, and
+deliberately preserved contradictions — the same number of gaming hours was described as
+meaningful leisure by one participant and avoidance by another.
+
+That produced seven story clusters, then two refined story cards that challenged time-based
+judgement from opposite directions: **Story 1**, that reduced playtime does not mean the
+problem is resolved, and **Story 5**, that the same engagement means different things in
+different lives. The full synthesis, including all seven clusters and the analysis board, is
+on **[Design Iterations §2](Design-Iterations#part-2--from-transcripts-to-a-design-opportunity)**.
+
+Story 1 showed that controlling time does not automatically change the relationship with
+gaming. Story 5 showed that time cannot reliably diagnose the problem in the first place.
+Together:
+
+> **Time is not the central variable in anti-addiction design. Priority judgement is.**
+
+The opportunity became helping people compare the immediate reward of continuing with the
+delayed value of study, work, sleep or recovery — and making that comparison available while
+the decision is still open. The system does not decide what the user ought to value.
+
+**How Might We:** make personal time use visible and encourage reflection, without judging or
+restricting people's activities?
 
 F3 is what pushed this towards a *social* answer rather than a personal one: if other people
 are already the most effective regulator of when play starts and stops, then making time use
-visible to the people you live with works with that mechanism instead of against it.
+visible to the people you share a space with works with that mechanism instead of against it.
+
+---
 
 ## Literature
 
-- **Frommel, J. & Mandryk, R. L. (2022).** Daily Quests or Daily Pests? The Benefits and
-  Pitfalls of Engagement Rewards in Games. *Proc. ACM Hum.-Comput. Interact.* 6, CHI PLAY,
-  Article 226. https://doi.org/10.1145/3549489
-  → Externally imposed reward structures can undermine the experience they aim to support.
-  Directly relevant to how we frame goals in our own system.
-
-- **Baumeister, R. F. & Leary, M. R. (1995).** The Need to Belong: Desire for Interpersonal
-  Attachments as a Fundamental Human Motivation. *Psychological Bulletin*, 117(3), 497–529.
-  → Grounds our social layer: belonging drives both game engagement and accountability
-  between housemates. F3 is this showing up in our own data.
+**Used directly in the design**
 
 - **Hallnäs, L. & Redström, J. (2001).** Slow Technology — Designing for Reflection.
   *Personal and Ubiquitous Computing*, 5(3), 201–212. https://doi.org/10.1007/PL00000019
@@ -149,11 +216,46 @@ visible to the people you live with works with that mechanism instead of against
   → The basis for moving the interaction off the screen: location, shape and colour of a
   physical object can carry meaning that an interface element cannot.
 
+- **Baumeister, R. F. & Leary, M. R. (1995).** The Need to Belong: Desire for Interpersonal
+  Attachments as a Fundamental Human Motivation. *Psychological Bulletin*, 117(3), 497–529.
+  → Grounds our social layer: belonging drives both game engagement and accountability
+  between people who share a space. F3 is this showing up in our own data.
+
 - **Dunne, A. & Raby, F. (2013).** *Speculative Everything: Design, Fiction, and Social
   Dreaming.* MIT Press.
   → Method behind our "Responsibility Score" exercise, which we built in order to find the
   boundary we did not want to cross. See
-  [Design Iterations](Design-Iterations#decisions-and-what-changed).
+  [Design Iterations](Design-Iterations#decisions-traced-to-evidence).
+
+**Shaped the problem framing**
+
+- **Frommel, J. & Mandryk, R. L. (2022).** Daily Quests or Daily Pests? The Benefits and
+  Pitfalls of Engagement Rewards in Games. *Proc. ACM Hum.-Comput. Interact.* 6, CHI PLAY,
+  Article 226. https://doi.org/10.1145/3549489
+  → Externally imposed reward structures can undermine the experience they aim to support.
+
+- **Herrnstein, R. J. (1961).** Relative and absolute strength of response as a function of
+  frequency of reinforcement. *Journal of the Experimental Analysis of Behavior*, 4(3),
+  267–272.
+  → The reinforcement account behind our initial Skinner Box lens.
+
+- **Arkes, H. R. & Blumer, C. (1985).** The psychology of sunk cost. *Organizational
+  Behavior and Human Decision Processes*, 35(1), 124–140.
+  → Behind the sunk-cost / collection row of the mechanism map.
+
+- **Kahneman, D. & Tversky, A. (1979).** Prospect theory: An analysis of decision under
+  risk. *Econometrica*, 47(2), 263–291.
+  → Immediate versus delayed value — the comparison the Token is built around.
+
+- **Iacovides, I. & Mekler, E. D. (2019).** The role of gaming during difficult life
+  experiences. *Proc. CHI 2019*.
+  → Gaming as a coping resource rather than only a risk. Directly relevant to F4 and to our
+  decision not to treat play as the problem.
+
+> **To verify before formal submission.** Three sources carried over from the team's initial
+> literature note still need full bibliographic details checked: Klonsky et al. (2016),
+> Krossbakken et al. (2018), and Psychreg (2017). One Acta Psychologica article is currently
+> cited only by PII (S0001691823002238).
 
 ## Research ethics
 
