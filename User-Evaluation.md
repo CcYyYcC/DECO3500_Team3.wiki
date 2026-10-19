@@ -11,7 +11,7 @@ Two formative rounds. Neither is a test of natural multi-user use — that is st
 | **Time** | 8 seconds = 1 hour | 8 seconds = 1 hour |
 | **What it could show** | Whether one person can operate and read the system | Whether a shared trace can be read and what it provokes |
 | **What it could not** | Anything social | Genuine reciprocal interaction |
-| **Evidence** | [`/research/user_test/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test) | [`/research/user_test/Evaluation_02/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/Evaluation_02) |
+| **Evidence** | [`Evaluation_01/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/Evaluation_01) | [`Evaluation_02/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/Evaluation_02) + [session video](https://uq-my.sharepoint.com/:f:/g/personal/s4869678_uq_edu_au/IgDWr9cMWAxRRL6zvjUJqd2RAbgsj0kCSoiQcYin2A4xwsg?e=zzkowJ) |
 
 ---
 
@@ -24,6 +24,7 @@ two study sessions each, blue Study Token and Tower. The other tokens did not ex
 > **About the evidence.** The interview sections of the printed observation sheets are
 > largely blank, so counts come from the marked sheets and detail comes from the transcripts.
 > These transcripts are direct, so the quotes below are participants' own words.
+> Evidence folder: [`Evaluation_01/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/Evaluation_01)
 
 ### At a glance
 
@@ -111,10 +112,16 @@ Tower, and were prompted into a staged housemate conversation.
 > much of the P02 material several voices are not separated turn by turn. Only lines tagged
 > `P01:` are attributed to a named participant. Everything else is **unattributed
 > staged-discussion material**. The findings below are therefore analytic paraphrases with
-> segment IDs, not quotations — writing "P02 felt anxious" would not be supportable. For any
-> verbatim quote, check the original recording and speaker assignment first.
-> Full analysis: [`Time_Tokens_Evaluation02_Analysis_EN.md`](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/research/user_test/Evaluation_02/Time_Tokens_Evaluation02_Analysis_EN.md) ·
-> protocol: [`Time_Tokens_Evaluation02_Protocol_EN.md`](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/research/user_test/Evaluation_02/Time_Tokens_Evaluation02_Protocol_EN.md)
+> segment IDs, not quotations — writing "P02 felt anxious" would not be supportable.
+>
+> **Session recordings:** [Round 2 video — UQ SharePoint](https://uq-my.sharepoint.com/:f:/g/personal/s4869678_uq_edu_au/IgDWr9cMWAxRRL6zvjUJqd2RAbgsj0kCSoiQcYin2A4xwsg?e=zzkowJ)
+> (UQ access only — the repository is public and the video shows identifiable participants).
+> The recordings are the primary record and the transcripts are cleaned translations of them,
+> so this is where to verify wording and speaker assignment before publishing any direct quote.
+>
+> Evidence folder: [`Evaluation_02/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/Evaluation_02) ·
+> [analysis](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/research/user_test/Evaluation_02/Time_Tokens_Evaluation02_Analysis_EN.md) ·
+> [protocol](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/research/user_test/Evaluation_02/Time_Tokens_Evaluation02_Protocol_EN.md)
 
 ## Six themes
 
@@ -212,8 +219,8 @@ allocation, voluntary household conversation, or reflection caused by the hourly
 ## Limitations of Round 2
 
 **Very small corpus** — two transcripts support no prevalence claim. **Not verbatim** —
-cleaned, so publication-grade quotes need the audio. **Uncertain speakers** — much of the P02
-material cannot be assigned to a named person. **Facilitator effects** — the researcher
+cleaned, so publication-grade quotes need the recordings. **Uncertain speakers** — much of the
+P02 material cannot be assigned to a named person. **Facilitator effects** — the researcher
 explained the 8-second simulation and automatic upload, asked participants to go and look at
 the Tower, and prompted the discussion; interpretation after explanation is not evidence of
 spontaneous discoverability. **Simulation and time compression** — housemate B was programmed
