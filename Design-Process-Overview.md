@@ -3,12 +3,16 @@
 **Team 3 (GG) · DECO3500 Social & Mobile Computing · Semester 2, 2026**  
 **Project:** Time Tokens & Time Tower
 
+
 | Key material | Link |
 | --- | --- |
-| A2 poster | [Final poster](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/design/poster/TimeTokens_A2_Poster.pdf) |
-| Prototype and deployment | [Prototype documentation](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/prototype) · [Repository README](https://github.com/CcYyYcC/DECO3500_Team3) |
-| Promotional materials | [Video and exhibition materials](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/design/promotional) |
-| Detailed process evidence | [Project Development Notebook](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/process/DECO3500_Project_Development_Notebook.pdf) |
+| A2 Poster | [Final Poster](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/design/poster/TimeTokens_A2_Poster.pdf) |
+| A5 Brochure | [Time Tokens A5 Brochure](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/design/poster/Time_Tokens_A5_brochure.pdf) |
+| Final Prototype Video | [Demonstration Video](https://uq-my.sharepoint.com/:v:/g/personal/s4869678_uq_edu_au/IQAxGf4dGrujRqTYqOm0ecLvAa5v6z6tjhOLYUTiEq7bX1c?e=WLaKEZ) |
+| Prototype & Deployment | [Prototype Documentation](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/prototype) |
+| Promotional Materials | [Exhibition Materials](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/design/promotional) |
+| Project Development Notebook | [Development Notebook](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/process/DECO3500_Project_Development_Notebook.pdf) |
+
 
 ## Summary: from controlling play to reflecting on priorities
 
