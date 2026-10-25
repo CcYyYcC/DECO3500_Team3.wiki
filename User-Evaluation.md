@@ -11,7 +11,7 @@ Two formative rounds. Neither is a test of natural multi-user use — that is st
 | **Time** | 8 seconds = 1 hour | 8 seconds = 1 hour |
 | **What it could show** | Whether one person can operate and read the system | Whether a shared trace can be read and what it provokes |
 | **What it could not** | Anything social | Genuine reciprocal interaction |
-| **Evidence** | [`Evaluation_01/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/Evaluation_01) | [`Evaluation_02/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/Evaluation_02) + [session video](https://uq-my.sharepoint.com/:f:/g/personal/s4869678_uq_edu_au/IgDWr9cMWAxRRL6zvjUJqd2RAbgsj0kCSoiQcYin2A4xwsg?e=zzkowJ) |
+| **Evidence** | [`round_1/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/round_1) | [`round_2/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/round_2) + [session video](https://uq-my.sharepoint.com/:f:/g/personal/s4869678_uq_edu_au/IgDWr9cMWAxRRL6zvjUJqd2RAbgsj0kCSoiQcYin2A4xwsg?e=zzkowJ) |
 
 ---
 
@@ -24,7 +24,7 @@ two study sessions each, blue Study Token and Tower. The other tokens did not ex
 > **About the evidence.** The interview sections of the printed observation sheets are
 > largely blank, so counts come from the marked sheets and detail comes from the transcripts.
 > These transcripts are direct, so the quotes below are participants' own words.
-> Evidence folder: [`Evaluation_01/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/Evaluation_01)
+> Evidence folder: [`round_1/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/round_1)
 
 ### At a glance
 
@@ -119,9 +119,9 @@ Tower, and were prompted into a staged housemate conversation.
 > The recordings are the primary record and the transcripts are cleaned translations of them,
 > so this is where to verify wording and speaker assignment before publishing any direct quote.
 >
-> Evidence folder: [`Evaluation_02/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/Evaluation_02) ·
-> [analysis](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/research/user_test/Evaluation_02/Time_Tokens_Evaluation02_Analysis_EN.md) ·
-> [protocol](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/research/user_test/Evaluation_02/Time_Tokens_Evaluation02_Protocol_EN.md)
+> Evidence folder: [`round_2/`](https://github.com/CcYyYcC/DECO3500_Team3/tree/main/research/user_test/round_2) ·
+> [analysis](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/research/user_test/round_2/results/Time_Tokens_Evaluation02_Analysis_EN.md) ·
+> [protocol](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/research/user_test/round_2/protocol/Time_Tokens_Evaluation02_Protocol_EN.md)
 
 ## Six themes
 
