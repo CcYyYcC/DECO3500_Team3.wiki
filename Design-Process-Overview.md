@@ -30,7 +30,7 @@ We first explored reward loops, daily-game obligations, sunk costs and social co
 We organised the accounts into **seven story clusters**, then examined two contrasting stories in depth. **Story 1** suggested that restricting playtime does not necessarily change why someone wants to keep playing. **Story 5** showed that similar gaming hours can mean different things depending on a person's circumstances. Together, these stories shifted our focus from *reducing time* to *supporting deliberate priority choices*.
 
 
-![Stories 1 and 5 leading to a design opportunity](https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/research/analysis/design%20opportunity.png)
+![Stories 1 and 5 leading to a design opportunity](https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/research/analysis/design%20opportunity.jpg)
 
 *Figure 2. Research synthesis connecting two refined stories to the design opportunity (Development Notebook, p. 7).*
 
