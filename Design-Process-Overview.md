@@ -87,9 +87,9 @@ Our next evaluation should involve two real users in their own shared space, fol
 
 | Team member | Main contribution |
 | --- | --- |
-| Yucheng Chen | Ethical analysis, Wiki structure and repository organisation |
+| Bo Wang | Developed and refined Token–Tower interactions, including flip detection, timing, LED and vibration feedback, ESP-NOW communication, confirmation prompts, and shared time visualisation. Revised user evaluation protocols, organised and translated testing data, conducted NVivo thematic coding, and prepared qualitative and quantitative analyses. Organised the GitHub repository structure and documentation, and prepared the Design Process Overview by integrating research findings, design decisions, prototype development, and evaluation results. |
 | Yiyang Qin | Hardware prototyping, 3D modelling, printing and physical assembly |
-| Bo Wang | Prototype interaction development, evaluation preparation and data analysis |
+| Yucheng Chen | Ethical analysis, Wiki structure and repository organisation |
 | Zhaoguo Huang | User research, evaluation planning and insight synthesis |
 | Yuming Zhong | User research and interviews |
 
