@@ -5,9 +5,9 @@ and what each discarded version contributed.
 
 > Full process record: [**Project Development Notebook**](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/process/DECO3500_Project_Development_Notebook.pdf) ·
 > Build record and photographs: [`/prototype/README.md`](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/prototype/README.md) ·
-> Concept figure index: [`/design/concepts/`](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/design/concepts/README.md)
+> Concept figure index: [`/design/initial_concepts/`](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/design/initial_concepts/README.md)
 
-<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/build/current-build-tower-and-tokens.jpg" width="420">
+<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/interaction_flow/current-build-tower-and-tokens.jpg" width="420">
 
 <sub>*Latest build — three Tokens, the Tower's accumulated activity traces, and the hook-and-loop planning strips down the side.*</sub>
 
@@ -94,7 +94,7 @@ low confidence, stress, avoidance or a lack of rewarding alternatives. Time alon
 you which. Support has to help people interpret their own activity rather than impose one
 threshold.
 
-<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/concepts/01-stories-to-design-opportunity.jpg" width="760">
+<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/initial_concepts/01-stories-to-design-opportunity.jpg" width="760">
 
 <sub>*Refined Stories 1 and 5 converging into the design opportunity. Team analysis board.*</sub>
 
@@ -134,11 +134,11 @@ Deadline pressure as a spatial threat. A boat moves toward a sea monster when no
 made and toward a lighthouse when real-world work is completed. A multiplayer version let
 friends see each other's positions and send lightweight encouragement.
 
-<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/concepts/02-odyssey-escape.jpg" width="760">
+<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/initial_concepts/02-odyssey-escape.jpg" width="760">
 
 <sub>*Odyssey Escape — core mechanic, input and multiplayer state. Concept visualisation produced during ideation, not an engineering drawing.*</sub>
 
-<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/concepts/03-deadline-shark-nautical.jpg" width="760">
+<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/initial_concepts/03-deadline-shark-nautical.jpg" width="760">
 
 <sub>*The same direction as a physical object: the boat sits between the danger zone and the lighthouse.*</sub>
 
@@ -172,7 +172,7 @@ The loaded rounds became characters placed around a rotating schedule. Each char
 planned period; when its time arrives, completing the plan launches it into a central battle.
 Commitment and progression preserved, gun replaced with a fantasy board game.
 
-<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/concepts/04-conquest-wheel.jpg" width="760">
+<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/initial_concepts/04-conquest-wheel.jpg" width="760">
 
 <sub>*Conquest Wheel — rotating schedule, character roles, internal mechanism study.*</sub>
 
@@ -185,7 +185,7 @@ The combat metaphor removed entirely. Modular blocks represent study, gaming, re
 activity. The user arranges a planned timeline, then builds the actual timeline as the day
 unfolds — a physical comparison between intention and lived experience.
 
-<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/concepts/05-physical-landscape.jpg" width="760">
+<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/initial_concepts/05-physical-landscape.jpg" width="760">
 
 <sub>*Planned and actual time as parallel rows of modular activity blocks.*</sub>
 
@@ -214,7 +214,7 @@ screen. Working through **Slow Technology**, **Tangible Interaction** and **Spec
 Design** produced *Tangible Task Blocks* — physical blocks moved between Later, Today and Done
 — the direct ancestor of the Token. Slow Technology is where our commitment to gradual,
 ambient feedback over immediate correction came from. Full record:
-[`/design/Miro_Design_Concepts.md`](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/design/Miro_Design_Concepts.md).
+[`/design/frameworks/Miro_Design_Concepts.md`](https://github.com/CcYyYcC/DECO3500_Team3/blob/main/design/frameworks/Miro_Design_Concepts.md).
 
 Two external references shaped the object. ***In Time*** (2011) gave us the gesture and the
 tangible container, with its economic framing deliberately rejected: the Tower accumulates
@@ -234,13 +234,13 @@ The Physical Landscape became a smaller system: separate tokens for Study, Exerc
 Gaming, each turning a chosen hour into a tangible unit, and a Tower that collects completed
 units so the day reads as a mixture of activities rather than one productivity score.
 
-<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/concepts/06-time-tokens-and-tower.jpg" width="760">
+<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/design_sprints/06-time-tokens-and-tower.jpg" width="760">
 
 <sub>*Final system direction — Token states and Tower record.*</sub>
 
 **Core cycle: Flip → Track → Transfer → Reflect & Restart**
 
-<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/build/interaction-flip-track-transfer.jpg" width="760">
+<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/interaction_flow/interaction-flip-track-transfer.jpg" width="760">
 
 <sub>*Flip prompt, timing, and transfer confirmation on the built Token.*</sub>
 
@@ -259,7 +259,7 @@ Three sketched forms before committing: a capsule with a moving section, a trian
 and a cylinder with simple LEDs. Sketching separated the interaction problem from the styling
 problem.
 
-<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/concepts/07-form-sketches.jpg" width="620">
+<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/iterations/07-form-sketches.jpg" width="620">
 
 <sub>*Capsule, triangular body and cylinder.*</sub>
 
@@ -270,7 +270,7 @@ units, a ball tilt switch for upright/flipped. Clear enough to discuss, and it e
 limits — a cylinder rolls, its resting direction is ambiguous, and three LEDs can only show a
 small set of discrete states.
 
-<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/concepts/08-cylinder-minimal-prototype.jpg" width="760">
+<img src="https://raw.githubusercontent.com/CcYyYcC/DECO3500_Team3/main/design/iterations/08-cylinder-minimal-prototype.jpg" width="760">
 
 <sub>*Minimal cylindrical flip-to-time Token with exploded internal view. Intermediate design, not the final implementation.*</sub>
 
